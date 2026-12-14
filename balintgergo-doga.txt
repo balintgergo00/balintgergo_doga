@@ -13,3 +13,33 @@ Gyakorlati megvalósításban sokszor két fő dolgozik egy számítógépen ami
 Scrum csapat: Stakeholders -> Product Owners -> Scrum Master -> Dev Team (változhat de a lényeg ez)
 Minden nap tartanak egy Daily Scrum meetinget ahol megbeszélik, hogy ki hogyan halad és mit fog csinálni (rövid, max 15 perc)
 Scrum review: az sprintet nézik át, megtervezik, megbeszélik, visszatekintenek.
+
+githhub:
+ C:\Users\balintgergo\Desktop\balintgergo>git init
+Initialized empty Git repository in C:/Users/balintgergo/Desktop/balintgergo/.git/
+
+C:\Users\balintgergo\Desktop\balintgergo>git add .
+
+C:\Users\balintgergo\Desktop\balintgergo>git commit -m "commit"
+[master (root-commit) f4cfb42] commit
+ 3 files changed, 64 insertions(+)
+ create mode 100644 Program.cs
+ create mode 100644 balintgergo-doga.txt
+ create mode 100644 folyamatabra.drawio.png
+
+C:\Users\balintgergo\Desktop\balintgergo>git branch -M main
+
+C:\Users\balintgergo\Desktop\balintgergo>git remote add origin https://github.com/balintgergo00/balintgergo_doga.git
+
+C:\Users\balintgergo\Desktop\balintgergo>git push -u origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (5/5), 163.44 KiB | 27.24 MiB/s, done.
+Total 5 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/balintgergo00/balintgergo_doga.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+C:\Users\balintgergo\Desktop\balintgergo>
