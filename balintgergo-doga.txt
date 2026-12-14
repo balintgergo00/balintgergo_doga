@@ -1,0 +1,15 @@
+Doga:
+1. 
+Git és GitHub - segíti a csapatmunkát, a collaborációt és a könnyen lehet ezzel a verziókat kezelni. 
+Figma - Design program. Egyszerűen lehet egy program UI -át megtervezni. Könnyen lehet kollaboráció.
+Jira, Notion - Product Manager eszközök amikkel lehet a feladatokat menedzselni és könnyen átlátható. Rengeteg erre használható eszköz van még.
+Claude Code (vagy bármilyen más AI) - Manapság a hatékony kódoláshoz elengedhetetlen. Segíti a kódolást, debuggingba hatalmas segítség-
+
+4.  
+Az extrém programozás értékrendjei segítik a a fejlesztést. Az értékrendek: bátorság (beismerni a hibákat), tisztelet (kollegák tisztelete, segítése), 
+Gyakorlati megvalósításban sokszor két fő dolgozik egy számítógépen amikoris az egyik a kódot írja a mmásik meg csak ellenőrzí. Így precíz kódot adunk ki a kezünk közül, és kevés a hibalehetőség. Azonban nagyon erőforrás igényes.
+
+5.
+Scrum csapat: Stakeholders -> Product Owners -> Scrum Master -> Dev Team (változhat de a lényeg ez)
+Minden nap tartanak egy Daily Scrum meetinget ahol megbeszélik, hogy ki hogyan halad és mit fog csinálni (rövid, max 15 perc)
+Scrum review: az sprintet nézik át, megtervezik, megbeszélik, visszatekintenek.
